@@ -60,9 +60,8 @@ function selectProduct(key, name, button) {
     currentProduct.textContent = name;
 
     if (activeScene === "onwall") {
-        roomImage.src = scene.image;
-        roomPreview.style.setProperty("--tile-pattern", `url("images/onwall/${key}.webp")`);
-        roomPreview.classList.add("wall-preview");
+        roomImage.src = `images/onwall/onwall_${key}.webp`;
+        roomPreview.classList.remove("wall-preview");
     } else {
         roomPreview.classList.remove("wall-preview");
         roomImage.src = `images/${activeScene}/${activeScene}_${key}.webp`;
@@ -77,8 +76,7 @@ function openScene(key) {
     intro.hidden = true;
     workspace.hidden = false;
     sceneTitle.textContent = scene.title;
-    roomPreview.classList.toggle("wall-preview", key === "onwall");
-    roomPreview.style.setProperty("--tile-pattern", 'url("images/onwall/stripewood.webp")');
+    roomPreview.classList.remove("wall-preview");
     roomImage.src = scene.image;
     roomImage.alt = `${scene.title} tile preview`;
     productList.replaceChildren();
