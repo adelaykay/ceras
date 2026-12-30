@@ -1,249 +1,401 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Cera's</title>
-        <link rel="shortcut icon" href="images/boxlogo.png" type="image/x-icon">
-        <link rel="stylesheet" href="style/bootstrap.min.css">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
-        <link rel="stylesheet" href="style/main.css">
-        <script src="https://kit.fontawesome.com/802776c1c1.js" crossorigin="anonymous"></script>
-        <script src="//code.jquery.com/jquery-1.11.1.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2" crossorigin="anonymous"></script>
-        <script src="/Ceras/js/bootstrap.bundle.min.js"></script>
-        <script src="js/main.js"></script>
-    </head>
-    <body>
-        <!-- Header -->
-        <div class="fixed-top abs-top">
-            <!-- Logo / Offcanvas nav -->
-            <nav class="navbar navbar-dark bg-teal">
-              <div class="container-fluid">
-                <a class="navbar-brand" href="#"><img src="images/logo_light.png" alt="" height="50px"></a>
-                <button class="navbar-toggler d-none d-md-block" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
-                  <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="offcanvas bg-dark opacity-50 offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-                  <div class="offcanvas-header">
-                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel"></h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                  </div>
-                  <div class="offcanvas-body">
-                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 pt-5 fs-4">
-                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" id="offcanvasNavbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                          Floor Tiles
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="offcanvasNavbarDropdown1">
-                          <li><a class="dropdown-item" href="livingroomfloor.html">Living Room Floor</a></li>
-                          <li><a class="dropdown-item" href="kitchenfloor.html">Kitchen Floor</a></li>
-                          <li><a class="dropdown-item" href="bedroomfloor.html">Bedroom Floor</a></li>
-                          <li><a class="dropdown-item" href="bathroomfloor.html">Bathroom Floor</a></li>
-                          <li><a class="dropdown-item" href="outdoorfloor.html">Outdoor Floor</a></li>
-                          <li><a class="dropdown-item" href="commercialfloor.html">Commercial Floor</a></li>
-                        </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" id="offcanvasNavbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                          Wall Tiles
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="offcanvasNavbarDropdown2">
-                          <li><a class="dropdown-item" href="livingroomwall.html">Living Room Wall</a></li>
-                          <li><a class="dropdown-item" href="kitchenwall.html">Kitchen Wall</a></li>
-                          <li><a class="dropdown-item" href="bedroomwall.html">Bedroom Wall</a></li>
-                          <li><a class="dropdown-item" href="bathroomwall.html">Bathroom Wall</a></li>
-                          <li><a class="dropdown-item" href="outdoorwall.html">Outdoor Wall</a></li>
-                          <li><a class="dropdown-item" href="commercialwall.html">Commercial Wall</a></li>
-                        </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" id="offcanvasNavbarDropdown3" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                          Special Tiles
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="offcanvasNavbarDropdown3">
-                          <li><a class="dropdown-item" href="germfree.html">Germ Free Tiles</a></li>
-                          <li><a class="dropdown-item" href="anti-static.html">Anti-Static Tiles</a></li>
-                          <li><a class="dropdown-item" href="tac.html">Tac Tiles</a></li>
-                          <li><a class="dropdown-item" href="coolroof.html">Cool Roof Tiles</a></li>
-                        </ul>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </nav>
-            <!-- Navbar / Links -->
-            <nav class="navbar navbar-dark navbar-expand-md text-center text-bg-dark linkbar">
-              <div class="container-fluid">
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                  <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                  <ul class="navbar-nav menubarcolor fs-5">
-                    <li class="nav-item px-4">
-                      <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item px-4">
-                      <a class="nav-link" href="products.html">Products</a>
-                    </li>
-                    <li class="nav-item px-4">
-                      <a class="nav-link active" aria-current="page" href="expertscorner.html">Experts Corner</a>
-                    </li>
-                    <li class="nav-item px-4">
-                      <a class="nav-link" href="contact.html">Contact Us</a>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </nav>
-          </div>
-        <div class="placeholder"></div>
-        <!-- End of Navbar -->
-
-        
-        <div class="container-fluid">
-            <div class="row justify-content-center">
-                <div class="col-10">
-                    <div class="container-fluid">
-                        <div class="row align-items-center text-center">
-                            <div class="col-sm-12 col-md-6">
-                                <div>
-                                    <img class="position-relative" style="max-width: 100%; max-height: 100%;" src="images/insptoreality.png" alt="Reality">
-                                </div>
-                                <p>Find out why Cera's is your resource for inspiration and top-quality tile products. We have the right products, talented designers and over 5 years of tile experience. Don't trust your project to anyone else.</p>
-                            </div>
-                            <div class="col-sm-12 col-md-6">
-                                <div class="ratio ratio-16x9">
-                                    <iframe  src="https://www.youtube.com/embed/dLrmEm5kCB4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;picture-in-picture" allowfullscreen></iframe>
-                                </div>
-                            </div>
-                        </div>
-                        <hr class="border border-dark border-2">
-                        <div class="row d-flex justify-content-start">
-                            <span class="fs-4 fw-bold">
-                                <img style="max-width: 150px;" src="images/blog1.png" alt="blog1">
-                                Jeffrey Morgan
-                            </span>
-                            <p>June 20, 2013</p><br>
-                            <p>Natural stone is a beautiful, versatile option for flooring. Whether it is sophisticated or rustic, stone is an investment that can provide enjoyment for a lifetime. The key to maintaining the exquisite beauty of stone flooring is a good maintenance program.
-                            </p>
-                        </div>
-                        <hr class="border border-dark border-2">
-                        <div class="row d-flex justify-content-start">
-                            <span class="fs-4 fw-bold">
-                                <img style="max-width: 150px;" src="images/blog2.png" alt="blog2">
-                                Rio Hernandezks
-                            </span>
-                            <p>May 16, 2015</p><br>
-                            <p>If you're thinking about using Victorian Floor tiles in your home, garden or front path, you might be wondering where to start, especially as there are such an array of styles and colours to choose from. 
-                            </p>
-                        </div>
-                        <hr class="border border-dark border-2">
-                        <div class="row d-flex justify-content-start">
-                            <span class="fs-4 fw-bold">
-                                <img style="max-width: 150px;" src="images/blog3.png" alt="blog3">
-                                Jay Mi Chan
-                            </span>
-                            <p>Dec 05, 2019</p><br>
-                            <p>If you're thinking about using Victorian Floor tiles in your home, garden or front path, you might be wondering where to start, especially as there are such an array of styles and colours to choose from. 
-                            </p>
-                        </div>
-                        <br>
-                        <div class="row text-bg-dark p-5">
-                            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <div>
-                                            <div class="text-center p-3">
-                                                <img src="images/quote.png" alt="quote" width="50px">
-                                            </div>
-                                            <div>
-                                                <p>I attempted to select all attributes but they may handiest take three. So, except his superb work (even designed my rest room tile process once I have become beaten), Cera's is going beyond any company I've worked with. He responds undoubtedly to any and all requests; always suggests while he says he will; and he usually ANSWERS HIS PHONE or calls back - ALWAYS! Even while all I need is recommendation months after the job was executed. You will in no way be sorry to try Cera's.</p><br>
-                                                <i>Kalvan Phillips</i>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <div>
-                                            <div class="text-center p-3">
-                                                <img src="images/quote.png" alt="quote" width="50px">
-                                            </div>
-                                            <p>Cera's and the crew are very professional. Mark the owner was great to work with and he explained what he was doing through out the entire process. Exceptional at his craft, a perfectionist, an honest and get down to business work ethic. He protected our carpets and floors and cleaned up at the end of each day. We will call on him again without hesitation on future jobs. Thanks again for two beautiful bathrooms.</p><br>
-                                            <i>Cate Andre</i>
-                                        </div>
-                                    </div>
-                                </div>
-                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-                                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                  <span class="visually-hidden">Previous</span>
-                                </button>
-                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
-                                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                  <span class="visually-hidden">Next</span>
-                                </button>
-                            </div>
-                        </div>
-                        <br>
-                        <div class="row text-center">
-                            <p class="display-2">Need to calculate ?</p>
-                        </div>
-                        
-                        <br>
-                    </div>
-                </div>
-                <div class="col-9 col-md-8 pb-5">
-                    <div class="row colorGradient rounded-5 p-4  align-items-center justify-content-around text-center calcshadow">
-                        <div class="col-md-4 bg-dark rounded-4">
-                            <img class="p-2" style="max-width: 100%; max-width: 100%;" src="images/logo_light.png" alt="logo">
-                            <h2 class="text-green">Our Calculator comes in handy!</h2>
-                            <img class="p-3" src="images/signs.png" style="max-width: 65%;" alt="">
-                        </div>
-                        <div class="col-md-4 p-3 problem">
-                            <h2 class="text-green">Length</h2>
-                            <input id="lengthInFeet" class="userInput rounded border-0 m-2" style="max-width: 100%;" type="number" placeholder="Feet"><button class="clear text-bg-dark border-0 rounded" onclick="clearInput(lengthInFeet)">clear</button>
-                            <input id="lengthInInches" class="userInput rounded border-0 m-2" style="max-width: 100%;" type="number" placeholder="Inches"><button class="clear text-bg-dark border-0 rounded" onclick="clearInput(lengthInInches)">clear</button><br>
-                            <button id="reset" class="btn btn-light text-dark bg-green btn-lg fs-4 bg-green rounded-3 border-0 m-2">Reset</button>
-                        </div>
-                        <div class="col-md-4 p-3 problem">
-                            <h2 class="text-green">Width</h2>
-                            <input id="widthInFeet" class="userInput rounded border-0 m-2" style="max-width: 100%;" type="number" placeholder="Feet"><button class="clear text-bg-dark border-0 rounded" onclick="clearInput(widthInFeet)">clear</button>
-                            <input id="widthInInches" class="userInput rounded border-0 m-2" style="max-width: 100%;" type="number" placeholder="Inches"><button class="clear text-bg-dark border-0 rounded" onclick="clearInput(widthInInches)">clear</button><br>
-                            <button id="calc" class="btn btn-light text-dark bg-green btn-lg fs-4 rounded-3 border-0 m-2">Calculate</button>
-                        </div>
-                        <div class="col-md-8 p-3 solution">
-                            <h2 class="text-white">Area Estimate</h2>
-                            <div style="max-width: max-content;" class="row text-center bg-dark rounded-4">
-                                <div>
-                                    <label class="bg-dark rounded text-white px-2" for="sqft">Square Footage Calculated<i class="text-dark">_</i></label><input id="sqft" class="results bg-light rounded border-0 m-2" type="number" disabled><br>
-                                </div>
-                                <div>
-                                    <label class="bg-dark rounded text-white px-2" for="sqft">10% Square Feet (Extra)<i class="text-dark">____</i></label><input id="xtra" class="results bg-light rounded border-0 m-2" type="number" disabled><br>
-                                </div>
-                                <div>
-                                    <label class="bg-dark rounded text-white px-2" for="sqft">Estimated Total Square Feet</label><input id="totalsqft" class="results bg-light rounded border-0 m-2" type="number" disabled><br>
-                                </div>
-                                
-                            </div>
-                            <div class="text-center p-3"><img id="reload" class="w-25" src="images/reload.png" alt=""></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#123b3a" name="theme-color"/>
+  <meta content="Practical tile planning advice and a room measurement calculator from Cera&rsquo;s Tiles in Lagos." name="description"/>
+  <title>
+   Planning and tile inspiration | Cera's Tiles
+  </title>
+  <link href="images/boxlogo.webp" rel="icon" type="image/webp"/>
+  <link href="style/main.css" rel="stylesheet"/>
+  <script defer="" src="js/tilecalc.js">
+  </script>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="site-header-inner">
+    <a aria-label="Cera's Tiles home" class="site-brand" href="index.html">
+     <img alt="Cera's Tiles" src="images/logo_light.webp"/>
+    </a>
+    <nav aria-label="Main navigation" class="primary-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="products.html">
+      Products
+     </a>
+     <a aria-current="page" href="expertscorner.html">
+      Inspiration
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+    <a class="header-action" href="visualiser_home.html">
+     Try the visualiser
+     <span aria-hidden="true">
+      &nearrow;
+     </span>
+    </a>
+    <details class="nav-menu">
+     <summary aria-label="Open navigation menu">
+      Menu
+     </summary>
+     <div class="nav-panel">
+      <nav aria-label="Main navigation">
+       <a href="index.html">
+        Home
+       </a>
+       <a href="products.html">
+        Products
+       </a>
+       <a aria-current="page" href="expertscorner.html">
+        Inspiration
+       </a>
+       <a href="contact.html">
+        Contact
+       </a>
+       <a href="visualiser_home.html">
+        Tile visualiser
+       </a>
+      </nav>
+     </div>
+    </details>
+   </div>
+  </header>
+  <main class="site-main">
+   <section class="page-intro site-width">
+    <p class="eyebrow">
+     Inspiration &amp; planning
+    </p>
+    <h1>
+     A little planning goes a long way.
+    </h1>
+    <p>
+     Use these practical notes to prepare for your project, then estimate tile quantities or talk with the Cera&rsquo;s showroom team.
+    </p>
+   </section>
+   <section class="page-section site-width">
+    <div class="article-layout">
+     <div class="article-list">
+      <article class="article-card">
+       <img alt="Tile planning inspiration" loading="lazy" src="images/blog1.webp"/>
+       <div>
+        <p class="eyebrow">
+         Planning note 01
+        </p>
+        <h3>
+         Start with the space
+        </h3>
+        <p>
+         Think about how each room is used before choosing a finish. Moisture, foot traffic, cleaning needs and light all affect what will work well.
+        </p>
+       </div>
+      </article>
+      <article class="article-card">
+       <img alt="Tile planning inspiration" loading="lazy" src="images/blog2.webp"/>
+       <div>
+        <p class="eyebrow">
+         Planning note 02
+        </p>
+        <h3>
+         Order samples and check the light
+        </h3>
+        <p>
+         Tile colour and texture can look different under showroom, daylight and evening lighting. Compare samples in the room before making a final selection.
+        </p>
+       </div>
+      </article>
+      <article class="article-card">
+       <img alt="Tile planning inspiration" loading="lazy" src="images/blog3.webp"/>
+       <div>
+        <p class="eyebrow">
+         Planning note 03
+        </p>
+        <h3>
+         Plan for cuts and future repairs
+        </h3>
+        <p>
+         Measure the full area and allow extra for cuts and breakage. Keep a few spare tiles from the same batch for future repairs when possible.
+        </p>
+       </div>
+      </article>
+      <article class="article-card">
+       <img alt="Tile planning inspiration" loading="lazy" src="images/tile-selections.webp"/>
+       <div>
+        <p class="eyebrow">
+         Planning note 04
+        </p>
+        <h3>
+         Use grout as part of the design
+        </h3>
+        <p>
+         A close grout colour gives a more continuous surface, while contrast highlights the tile layout. Confirm grout suitability with your installer.
+        </p>
+       </div>
+      </article>
+     </div>
+     <aside class="content-card">
+      <p class="eyebrow">
+       From idea to installation
+      </p>
+      <h2>
+       Get the details in place.
+      </h2>
+      <p>
+       Bring room measurements, photos and a sense of how the space is used when you visit. The showroom can help you compare finishes and discuss what to confirm with your installer.
+      </p>
+      <a class="button" href="contact.html">
+       Plan a showroom visit &rarr;
+      </a>
+     </aside>
+    </div>
+   </section>
+   <section class="page-section site-width calculator-anchor" id="tile-calculator">
+    <div class="section-heading">
+     <div>
+      <p class="eyebrow">
+       Project planning
+      </p>
+      <h2>
+       Tile quantity calculator
+      </h2>
+      <p>
+       Enter the room&rsquo;s length and width. We&rsquo;ll estimate area, add 10% for cuts, and show approximate tile counts.
+      </p>
+     </div>
+    </div>
+    <div class="calculator-layout">
+     <form class="calculator-form" id="tile-calculator-form">
+      <h2>
+       Room measurements
+      </h2>
+      <p>
+       Use feet and inches. Enter zero where a unit does not apply.
+      </p>
+      <div class="measure-row">
+       <label for="lengthInFeet">
+        Length
+        <div class="input-unit">
+         <input class="userInput" id="lengthInFeet" inputmode="decimal" min="0" placeholder="Feet" step="any" type="number"/>
+         <span>
+          ft
+         </span>
         </div>
-
-        <!-- Footer -->
-        <div class="container-fluid bg-teal text-white">
-            <div class="row justify-content-center align-items-center">
-            <div class="col-auto">2022 Cera's Tiles Inc. All rights reserved</div>
-            <div class="col-auto fs-2">
-                <i class="ps-4 fa-brands fa-instagram"></i>
-                <i class="ps-4 fa-brands fa-facebook-square"></i>
-                <i class="ps-4 fa-brands fa-linkedin"></i>
-                <i class="ps-4 fa-brands fa-twitter-square"></i>
-            </div>
-            </div>
+       </label>
+       <label for="lengthInInches">
+        &nbsp;
+        <div class="input-unit">
+         <input class="userInput" id="lengthInInches" inputmode="decimal" max="11.99" min="0" placeholder="Inches" step="any" type="number"/>
+         <span>
+          in
+         </span>
         </div>
-        <script src="js/tilecalc.js"></script>
-    </body>
+       </label>
+      </div>
+      <div class="measure-row">
+       <label for="widthInFeet">
+        Width
+        <div class="input-unit">
+         <input class="userInput" id="widthInFeet" inputmode="decimal" min="0" placeholder="Feet" step="any" type="number"/>
+         <span>
+          ft
+         </span>
+        </div>
+       </label>
+       <label for="widthInInches">
+        &nbsp;
+        <div class="input-unit">
+         <input class="userInput" id="widthInInches" inputmode="decimal" max="11.99" min="0" placeholder="Inches" step="any" type="number"/>
+         <span>
+          in
+         </span>
+        </div>
+       </label>
+      </div>
+      <p aria-live="polite" class="estimate-error" id="calc-error">
+      </p>
+      <div class="form-actions">
+       <button class="button" id="calc" type="button">
+        Calculate estimate
+       </button>
+       <button class="button button-secondary" id="reset" type="reset">
+        Reset
+       </button>
+      </div>
+     </form>
+     <section aria-live="polite" class="estimate-card solution">
+      <p class="eyebrow">
+       Your estimate
+      </p>
+      <h2>
+       Plan your tile quantity
+      </h2>
+      <div class="estimate-results">
+       <div class="estimate-stat">
+        <span>
+         Room area
+        </span>
+        <strong>
+         <output id="sqft">
+          &mdash;
+         </output>
+         ft&sup2;
+        </strong>
+       </div>
+       <div class="estimate-stat">
+        <span>
+         10% extra
+        </span>
+        <strong>
+         <output id="xtra">
+          &mdash;
+         </output>
+         ft&sup2;
+        </strong>
+       </div>
+       <div class="estimate-stat">
+        <span>
+         Area to cover
+        </span>
+        <strong>
+         <output id="totalsqft">
+          &mdash;
+         </output>
+         ft&sup2;
+        </strong>
+       </div>
+      </div>
+      <table class="estimate-table">
+       <thead>
+        <tr>
+         <th>
+          Tile dimensions
+         </th>
+         <th>
+          Approximate tiles
+         </th>
+        </tr>
+       </thead>
+       <tbody id="tile-counts">
+        <tr>
+         <td>
+          12 &times; 12 in
+         </td>
+         <td>
+          &mdash;
+         </td>
+        </tr>
+       </tbody>
+      </table>
+      <p class="estimate-note">
+       Counts include a 10% allowance and round up to whole tiles. They are planning estimates; layout, cuts, pattern and box quantities can change the final order. Confirm quantities with your installer.
+      </p>
+     </section>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="footer-main">
+    <div class="footer-brand">
+     <a aria-label="Cera's Tiles home" href="index.html">
+      <img alt="Cera's Tiles" src="images/logo_light.webp"/>
+     </a>
+     <p>
+      Thoughtful tile choices for homes and commercial spaces. Visit the Ikoyi showroom to explore finishes in person.
+     </p>
+    </div>
+    <div class="footer-links">
+     <h2 class="footer-title">
+      Explore
+     </h2>
+     <a href="products.html">
+      All products
+     </a>
+     <a href="floortiles.html">
+      Floor tiles
+     </a>
+     <a href="walltiles.html">
+      Wall tiles
+     </a>
+     <a href="specialtiles.html">
+      Special tiles
+     </a>
+     <a href="expertscorner.html">
+      Planning &amp; inspiration
+     </a>
+     <a href="visualiser_home.html">
+      Tile visualiser
+     </a>
+     <a href="calc.html">
+      Tile calculator
+     </a>
+    </div>
+    <div class="footer-contact">
+     <h2 class="footer-title">
+      Visit the showroom
+     </h2>
+     <p>
+      1 Olagunsoye Oyinlola Crescent,
+      <br/>
+      Ikoyi 1061, Lagos, Nigeria
+     </p>
+     <p>
+      <a href="tel:+2349024344722">
+       +234 902 434 4722
+      </a>
+     </p>
+     <p>
+      <a href="contact.html">
+       Directions and contact details &rarr;
+      </a>
+     </p>
+    </div>
+   </div>
+   <div class="footer-bottom">
+    <span>
+     &copy;
+     <span data-current-year="">
+      2026
+     </span>
+     Cera's Tiles. All rights reserved.
+    </span>
+    <div aria-label="Empyreal Works social profiles" class="footer-social-group">
+     <span class="footer-social-label">
+      Empyreal Works
+     </span>
+     <div class="social-links">
+      <a aria-label="Empyreal Works on GitHub" href="https://github.com/empyrealworks" rel="noopener noreferrer" target="_blank" title="GitHub">
+       <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+        <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.16c-3.22.7-3.9-1.36-3.9-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.57-.29-5.27-1.29-5.27-5.74 0-1.27.45-2.3 1.19-3.11-.12-.29-.52-1.48.11-3.08 0 0 .97-.31 3.16 1.19a10.95 10.95 0 0 1 5.75 0c2.2-1.5 3.16-1.19 3.16-1.19.63 1.6.23 2.79.11 3.08.74.81 1.19 1.84 1.19 3.11 0 4.46-2.7 5.44-5.28 5.73.41.36.78 1.07.78 2.16v3.2c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z">
+        </path>
+       </svg>
+      </a>
+      <a aria-label="Empyreal Works on LinkedIn" href="https://www.linkedin.com/company/empyrealdigitalworks/" rel="noopener noreferrer" target="_blank" title="LinkedIn">
+       <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+        <path d="M20.45 2H3.55C2.69 2 2 2.67 2 3.5v17c0 .83.69 1.5 1.55 1.5h16.9c.86 0 1.55-.67 1.55-1.5v-17c0-.83-.69-1.5-1.55-1.5ZM8.1 18.3H5.15V9.4H8.1v8.9ZM6.62 8.18a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42ZM18.3 18.3h-2.94v-4.33c0-1.03-.02-2.35-1.43-2.35-1.44 0-1.66 1.12-1.66 2.28v4.4H9.33V9.4h2.82v1.22h.04c.39-.7 1.35-1.43 2.78-1.43 2.97 0 3.52 1.95 3.52 4.49v4.62Z">
+        </path>
+       </svg>
+      </a>
+      <a aria-label="Empyreal Works on Facebook" href="https://www.facebook.com/empyrealworks" rel="noopener noreferrer" target="_blank" title="Facebook">
+       <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+        <path d="M13.6 21v-8.2h2.76l.41-3.2H13.6V7.56c0-.93.26-1.56 1.59-1.56h1.7V3.14C16.06 3.05 15.22 3 14.24 3c-2.89 0-4.87 1.76-4.87 5v1.6H6.1v3.2h3.27V21h4.23Z">
+        </path>
+       </svg>
+      </a>
+      <a aria-label="Empyreal Works on Instagram" href="https://www.instagram.com/empyrealworks/" rel="noopener noreferrer" target="_blank" title="Instagram">
+       <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+        <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.5-3a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z">
+        </path>
+       </svg>
+      </a>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <script defer="" src="js/site.js">
+  </script>
+ </body>
 </html>

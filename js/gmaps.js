@@ -1,38 +1,34 @@
-var q = "";
-var linkKey = "https://www.google.com/maps/embed/v1/search?key=AIzaSyBK73HewkhHBVVs9nI98-HY_N7cZM_kdjE" 
-var zoom = 14;
-var defaultLoc = "ikoyi, Lagos"
+const showroomAddress = "1 Olagunsoye Oyinlola Crescent, Ikoyi, Lagos, Nigeria";
+const mapFrame = document.querySelector("#map-canvas");
+const addressInput = document.querySelector("#address");
+const directionsForm = document.querySelector("#directions-form");
+const directionsLink = document.querySelector("#directions-link");
 
-//Get users geolocation
-if (navigator.geolocation) {
-    q = navigator.geolocation.getCurrentPosition(handleGetCurrentPosition, onError);
+function updateDirections(address = "") {
+    const origin = address.trim();
+    const destination = encodeURIComponent(showroomAddress);
+    const mapQuery = encodeURIComponent(showroomAddress);
 
-    function handleGetCurrentPosition(location) {
-        location.coords.latitude;
-        location.coords.longitude;
-    }
-
-    function onError() {
-        q = defaultLoc;
-    }
+    mapFrame.src = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
+    directionsLink.href = origin
+        ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${destination}&travelmode=driving`
+        : `https://www.google.com/maps/dir/?api=1&destination=${destination}&travelmode=driving`;
+    directionsLink.textContent = origin ? "Get directions from this address" : "Open showroom directions";
 }
 
-//Set initial map based on user geolocation or NY, NY
-var srcContent = linkKey + "&q=" + q + "&zoom=" + zoom;
-$("#map-canvas").attr("src", srcContent);
+directionsForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const address = addressInput.value.trim();
+    if (!address) {
+        addressInput.focus();
+        addressInput.setCustomValidity("Enter your starting address to get directions.");
+        addressInput.reportValidity();
+        return;
+    }
 
-//Change map based on user input in textbox and a click or enter key submission. 
-$(function () {
-    $('#submit').on('keypress click', function (e) {
-        if ($('#address').val().length === 0) {
-            q = defaultLoc;
-        }
-        else {
-            q = $('#address').val();
-        }
-        srcContent = linkKey + "&q=" + q + "&zoom=" + zoom;
-        if (e.which === 13 || e.type === 'click') {
-            $("#map-canvas").attr("src", srcContent);
-        }
-    });
+    addressInput.setCustomValidity("");
+    updateDirections(address);
 });
+
+addressInput?.addEventListener("input", () => addressInput.setCustomValidity(""));
+updateDirections();
